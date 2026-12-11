@@ -1,0 +1,16 @@
+{
+  "project": "Plant Doctor AI",
+  "model": {
+    "backbone": "MobileNetV2 (alpha=1.0), ImageNet weights converted from timm mobilenetv2_100_ra-b33bc2c4",
+    "input_size": 160,
+    "preprocessing": "PIL BILINEAR squash-resize to 160x160, then ImageNet mean/std normalisation (inside the model)",
+    "split": "bottom = stem + blocks.0-4 (frozen, ImageNet weights); top = blocks.5-6 + head conv + GAP + Dropout(0.3) + Dense(38) (fine-tuned)",
+    "backbone_weights": "weights/mobilenetv2_100.pth",
+    "finetuned_weights": "models/top_best.weights.h5",
+    "num_classes": 38,
+    "class_labels": "data/classes.json"
+  },
+  "test_data": { "manifest": "test_data/test_manifest.csv", "image_dir": "test_data" },
+  "training_status": { "epochs_completed": 9, "planned_epochs": 10, "checkpoint_epoch": 9, "state_file": "models/ft_state.json" },
+  "calibration": "not yet done - no temperature scaling / uncertainty threshold has been fitted"
+}

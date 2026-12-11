@@ -1,0 +1,28 @@
+{
+  "plantdoc_test": {
+    "n_images": 236,
+    "accuracy": 0.5635593220338984,
+    "macro_precision": 0.5688667013854984,
+    "macro_recall": 0.5391414141414141,
+    "macro_f1": 0.5374134859220144,
+    "weighted_f1": 0.5636404580089175,
+    "mean_confidence": 0.5506686568260193,
+    "model_inference_ms_per_image": 34.27
+  },
+  "plantvillage_test": {
+    "n_images": 1871,
+    "accuracy": 0.9786210582576162,
+    "macro_precision": 0.9790076210625746,
+    "macro_recall": 0.9784210526315787,
+    "macro_f1": 0.9783614542590475,
+    "weighted_f1": 0.9785605361262374,
+    "mean_confidence": 0.8476860523223877,
+    "model_inference_ms_per_image": 29.42
+  },
+  "_meta": {
+    "checkpoint": "top_best.weights.h5",
+    "checkpoint_sha256": "e42e2b35794948aa7bd4ce3162d06ecec116345e5ce4bf0e86a2bda94b2fde8d",
+    "limit": 0,
+    "note": "Uncalibrated softmax confidences; no Uncertain threshold applied."
+  }
+}

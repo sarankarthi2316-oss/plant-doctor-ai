@@ -1,0 +1,9 @@
+# Tested with Python 3.12 on Linux (CPU). Python 3.10-3.12 recommended on Windows.
+tensorflow>=2.16        # includes Keras 3 (required: weights are saved in Keras 3 .weights.h5 format)
+keras>=3.3
+numpy>=1.26
+pandas>=2.0
+pillow>=10.0
+scikit-learn>=1.3
+scipy>=1.11
+h5py>=3.10

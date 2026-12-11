@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+frontend/node_modules/
+.env
+.env.*
+!.env.example
+.vscode/
+.DS_Store
+
+test_data/
+models/ft_last.weights.h5
+/package-lock.json
