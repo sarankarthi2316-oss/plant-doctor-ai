@@ -1,0 +1,11 @@
+﻿image_file,crop,diagnosis,visual_assessment,review_status
+00857.jpg,Maize,Nitrogen Deficiency,Possible yellowing,Expert verification needed
+00681.jpg,Chilli,Nitrogen Deficiency,Inconclusive,Expert verification needed
+00112.jpg,Chickpea,Nitrogen Deficiency,Insufficient detail,Closer inspection needed
+00454.jpg,Bean,Nitrogen Deficiency,Possible yellowing,Expert verification needed
+00940.jpg,Cabbage,Nitrogen Deficiency,Insufficient detail,Closer inspection needed
+00613.jpg,Potato,Potassium Deficiency,Possible leaf symptoms,Expert verification needed
+00835.jpg,Potato,Magnesium Deficiency,Inconclusive,Expert verification needed
+00060.jpg,Watermelon,Nitrogen Deficiency,Possible yellowing,Expert verification needed
+00192.jpg,Potato,Potassium Deficiency,Inconclusive,Expert verification needed
+00587.jpg,Citrus,Nitrogen Deficiency,Inconclusive,Expert verification needed

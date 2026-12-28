@@ -1,0 +1,11 @@
+﻿image_file,crop,diagnosis,visual_assessment,review_status
+00491.jpg,Potato,Healthy,Appears generally healthy,Visual screening
+00052.jpg,Potato,Healthy,Appears generally healthy,Visual screening
+00862.jpg,Chilli,Healthy,Harvested produce; not suitable for plant-health assessment,Review suitability
+00959.jpg,Potato,Healthy,Image quality unclear,Closer inspection needed
+00530.jpg,Tobacco,Healthy,Field-level image lacks detail,Closer inspection needed
+00703.jpg,Paddy,Healthy,Appears generally healthy,Visual screening
+00217.jpg,Papaya,Healthy,Visible leaf spots,Flag for expert verification
+00962.jpg,Rice,Healthy,Possible leaf discoloration,Expert verification needed
+00018.jpg,Marigold,Healthy,Appears generally healthy,Visual screening
+00577.jpg,Rice,Healthy,Appears generally healthy,Visual screening

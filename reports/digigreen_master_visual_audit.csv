@@ -1,0 +1,51 @@
+﻿image_file,crop,diagnosis,visible_symptoms,visual_assessment,review_status
+00195.jpg,Pigeon Pea,,Pods visible but symptoms unclear,Inconclusive,Expert verification needed
+00387.jpg,Chilli,,Leaf curling and pale areas,Possible consistency,Expert verification needed
+00311.jpg,Mustard,,Small dark structures near flowering area,Inconclusive,Expert verification needed
+00411.jpg,Cauliflower,,No unmistakable deficiency symptoms,Inconclusive,Expert verification needed
+00310.jpg,Chilli,,Leaf curling and foliage distortion,Visually consistent,Expert verification needed
+00904.jpg,Brinjal,,Whole plant visible but damage unclear,Inconclusive,Expert verification needed
+00505.jpg,Cotton,,Aphids not identifiable,Inconclusive,Expert verification needed
+00541.jpg,Potato,,Field-level image lacks leaf detail,Insufficient detail,Expert verification needed
+00286.jpg,Chilli,,Dark spots or lesions visible,Possible consistency,Expert verification needed
+00034.jpg,Wheat,,Yellowing visible on leaves,Possible consistency,Expert verification needed
+00020.jpg,Chilli,Leaf Curl Virus,,Possible consistency,Expert verification needed
+00952.jpg,Guava,Rust,,Inconclusive,Expert verification needed
+00427.jpg,Wheat,Stripe Rust,,Inconclusive,Closer inspection needed
+00965.jpg,Brinjal,Phomopsis Blight,,Inconclusive,Expert verification needed
+00518.jpg,Banana,Panama Wilt,,Inconclusive,Expert verification needed
+00131.jpg,Banana,Sigatoka Leaf Spot,,Possible consistency,Expert verification needed
+00513.jpg,Banana,Panama Wilt,,Possible consistency,Expert verification needed
+00987.jpg,Rice,Blast,,Possible consistency,Expert verification needed
+00327.jpg,Groundnut,Collar Rot,,Possible consistency,Expert verification needed
+00011.jpg,Tomato,Leaf Curl Virus,,Possible consistency,Expert verification needed
+00483.jpg,Citrus,Scale Insects,,Inconclusive,Expert verification needed
+00984.jpg,Chilli,Thrips,,Inconclusive,Closer inspection needed
+00892.jpg,Maize,Fall Armyworm,,Inconclusive,Expert verification needed
+00342.jpg,Tobacco,Whiteflies,,Inconclusive,Closer inspection needed
+00525.jpg,Chilli,Mites,,Possible consistency,Expert verification needed
+00127.jpg,Mustard,Aphids,,Inconclusive,Closer inspection needed
+00035.jpg,Chilli,Thrips,,Inconclusive,Expert verification needed
+00354.jpg,Brinjal,Shoot and Fruit Borer,,Inconclusive,Closer inspection needed
+00830.jpg,Brinjal,Mites,,Inconclusive,Expert verification needed
+00576.jpg,Guava,Fruit Fly,,Inconclusive,Expert verification needed
+00857.jpg,Maize,Nitrogen Deficiency,,Possible yellowing,Expert verification needed
+00681.jpg,Chilli,Nitrogen Deficiency,,Inconclusive,Expert verification needed
+00112.jpg,Chickpea,Nitrogen Deficiency,,Insufficient detail,Closer inspection needed
+00454.jpg,Bean,Nitrogen Deficiency,,Possible yellowing,Expert verification needed
+00940.jpg,Cabbage,Nitrogen Deficiency,,Insufficient detail,Closer inspection needed
+00613.jpg,Potato,Potassium Deficiency,,Possible leaf symptoms,Expert verification needed
+00835.jpg,Potato,Magnesium Deficiency,,Inconclusive,Expert verification needed
+00060.jpg,Watermelon,Nitrogen Deficiency,,Possible yellowing,Expert verification needed
+00192.jpg,Potato,Potassium Deficiency,,Inconclusive,Expert verification needed
+00587.jpg,Citrus,Nitrogen Deficiency,,Inconclusive,Expert verification needed
+00491.jpg,Potato,Healthy,,Appears generally healthy,Visual screening
+00052.jpg,Potato,Healthy,,Appears generally healthy,Visual screening
+00862.jpg,Chilli,Healthy,,Harvested produce; not suitable for plant-health assessment,Review suitability
+00959.jpg,Potato,Healthy,,Image quality unclear,Closer inspection needed
+00530.jpg,Tobacco,Healthy,,Field-level image lacks detail,Closer inspection needed
+00703.jpg,Paddy,Healthy,,Appears generally healthy,Visual screening
+00217.jpg,Papaya,Healthy,,Visible leaf spots,Flag for expert verification
+00962.jpg,Rice,Healthy,,Possible leaf discoloration,Expert verification needed
+00018.jpg,Marigold,Healthy,,Appears generally healthy,Visual screening
+00577.jpg,Rice,Healthy,,Appears generally healthy,Visual screening
