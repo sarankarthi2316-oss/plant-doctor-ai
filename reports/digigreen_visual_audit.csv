@@ -1,0 +1,11 @@
+﻿image_file,crop,dataset_diagnosis,visible_symptoms,visual_assessment,review_status
+00195.jpg,Pigeon Pea,Pod Borer; Boron Deficiency,Pods visible but symptoms unclear,Inconclusive,Expert verification needed
+00387.jpg,Chilli,Thrips,Leaf curling and pale areas,Possible consistency,Expert verification needed
+00311.jpg,Mustard,Aphids,Small dark structures near flowering area,Inconclusive,Expert verification needed
+00411.jpg,Cauliflower,Boron Deficiency,No unmistakable deficiency symptoms,Inconclusive,Expert verification needed
+00310.jpg,Chilli,Leaf Curl Virus,Leaf curling and foliage distortion,Visually consistent,Expert verification needed
+00904.jpg,Brinjal,Shoot and Fruit Borer,Whole plant visible but damage unclear,Inconclusive,Expert verification needed
+00505.jpg,Cotton,Aphids,Aphids not identifiable,Inconclusive,Expert verification needed
+00541.jpg,Potato,Calcium Deficiency,Field-level image lacks leaf detail,Insufficient detail,Expert verification needed
+00286.jpg,Chilli,Anthracnose,Dark spots or lesions visible,Possible consistency,Expert verification needed
+00034.jpg,Wheat,Nitrogen Deficiency,Yellowing visible on leaves,Possible consistency,Expert verification needed

@@ -13,3 +13,8 @@ frontend/node_modules/
 test_data/
 models/ft_last.weights.h5
 /package-lock.json
+
+data/external_datasets/
+*.zip
+*.7z
+*.rar
